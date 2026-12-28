@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS AI Desktop",
+  "description": "Complete native Windows 10/11 Python 3.12 + PySide6 local AI personal assistant with Ollama, Faster-Whisper, Piper TTS, openWakeWord, SQLite memory, permission-gated automation, and developer tools.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

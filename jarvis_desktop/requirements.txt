@@ -1,0 +1,33 @@
+# JARVIS AI — Windows 10/11 Native Desktop Assistant Dependencies
+# Target runtime: Python 3.12 (x64)
+
+# Desktop Interface
+PySide6>=6.7.0,<7.0.0
+
+# System Monitoring & HTTP
+psutil>=6.0.0
+httpx>=0.27.0
+python-dotenv>=1.0.1
+
+# Voice Pipeline (100% Local)
+faster-whisper>=1.0.3
+openwakeword>=0.6.0
+piper-tts>=1.2.0
+sounddevice>=0.4.7
+numpy>=1.26.4,<2.2.0
+
+# Windows Computer Automation & Vision
+PyAutoGUI>=0.9.54
+pywin32>=306; sys_platform == "win32"
+opencv-python>=4.10.0.84
+mss>=9.0.1
+Pillow>=10.4.0
+
+# Web Integration (No Paid APIs Required)
+beautifulsoup4>=4.12.3
+lxml>=5.2.2
+
+# Optional local fallback TTS (Windows SAPI5) & browser session automation
+# Uncomment if needed:
+# pyttsx3>=2.90
+# playwright>=1.46.0
